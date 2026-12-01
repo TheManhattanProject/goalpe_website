@@ -1,39 +1,4 @@
 @font-face {
-    font-family: "arupala_bold_ita";
-    src: url("/assets/fonts/arupala_grotesk_trail/arupala_grotesk_trial_bold_italic.ttf");
-}
-
-@font-face {
-    font-family: "arupala_bold";
-    src: url("/assets/fonts/arupala_grotesk_trail/ArupalaGroteskTrial-Bold.ttf");
-}
-
-@font-face {
-    font-family: "arupala_medium_ita";
-    src: url("/assets/fonts/arupala_grotesk_trail/ArupalaGroteskTrial-MedIta.ttf");
-}
-
-@font-face {
-    font-family: "arupala_light";
-    src: url("/assets/fonts/arupala_grotesk_trail/ArupalaGroteskTrial-Light.ttf");
-}
-
-@font-face {
-    font-family: "arupala_super_bold_ita";
-    src: url("/assets/fonts/arupala_grotesk_trail/ArupalaGroteskTrial-SuperBdIt.ttf");
-}
-
-@font-face {
-    font-family: "arupala_ultra";
-    src: url("/assets/fonts/arupala_grotesk_trail/ArupalaGroteskTrial-Ultra.ttf");
-}
-
-@font-face {
-    font-family: "tthoves_reg";
-    src: url("/assets/fonts/tt_hoves/tt_hoves_pro_trial_regular.ttf");
-}
-
-@font-face {
     font-family: "roboto_reg";
     src: url("/assets/fonts/roboto/Roboto_Regular.ttf");
 }
@@ -75,7 +40,9 @@ body {
 }
 
 .first-block-label {
-    font-family: "arupala_bold_ita";
+    font-family: var(--gp-font-heading);
+    font-weight: 700;
+    font-style: italic;
     font-size: 48px;
     color: #E4F23C;
     text-align: center;
@@ -85,7 +52,9 @@ body {
 }
 
 .first-block-base {
-    font-family: "arupala_medium_ita";
+    font-family: var(--gp-font-heading);
+    font-weight: 500;
+    font-style: italic;
     font-size: 24px;
     color: #E5E5E5;
     text-align: center;
@@ -148,7 +117,9 @@ body {
     border: none;
     background-color: #BDC830;
     color: #131312;
-    font-family: "arupala_bold";
+    font-family: var(--gp-font-heading);
+    font-weight: 700;
+    font-style: normal;
     font-size: 14px;
     cursor: pointer;
 }
@@ -171,7 +142,9 @@ body {
     background-clip: text;
     -webkit-text-fill-color: transparent;
     color: transparent;
-    font-family: "arupala_super_bold_ita";
+    font-family: var(--gp-font-heading);
+    font-weight: 800;
+    font-style: italic;
     font-size: clamp(42px, 10vw, 75px);
     align-self: flex-start;
     justify-self: flex-end;
@@ -253,13 +226,17 @@ body {
 }
 
 .app-contents-items>div>label {
-    font-family: "arupala_bold";
+    font-family: var(--gp-font-heading);
+    font-weight: 700;
+    font-style: normal;
     font-size: 24px;
     color: #EEEEEE;
 }
 
 .app-contents-items>div>span {
-    font-family: "arupala_light";
+    font-family: var(--gp-font-heading);
+    font-weight: 300;
+    font-style: normal;
     font-size: 14px;
     color: #EEEEEE;
 }
@@ -302,7 +279,9 @@ body {
         display: flex;
         align-items: center;
         gap: 8px;
-        font-family: "arupala_bold_ita";
+        font-family: var(--gp-font-heading);
+        font-weight: 700;
+        font-style: italic;
         font-size: 20px;
         color: transparent;
         -webkit-text-stroke: 1px rgba(255, 255, 255, 0.5);
@@ -323,7 +302,9 @@ body {
 }
 
 .scroll-items {
-    font-family: "arupala_bold_ita";
+    font-family: var(--gp-font-heading);
+    font-weight: 700;
+    font-style: italic;
     font-size: 20px;
     display: flex;
     align-items: center;
@@ -397,13 +378,17 @@ body {
             justify-content: flex-start;
 
             & label {
-                font-family: "arupala_ultra";
+                font-family: var(--gp-font-heading);
+                font-weight: 900;
+                font-style: normal;
                 font-size: 16px;
                 color: #262626;
             }
 
             & span {
-                font-family: "arupala_bold_ita";
+                font-family: var(--gp-font-heading);
+                font-weight: 700;
+                font-style: italic;
                 font-size: 20px;
                 color: #E4F23C;
                 margin-top: 8px;
@@ -414,7 +399,9 @@ body {
 
     & p {
         margin-top: 16px;
-        font-family: "arupala_medium_ita";
+        font-family: var(--gp-font-heading);
+        font-weight: 500;
+        font-style: italic;
         font-size: 12px;
         color: #E7E8E1
     }
@@ -428,13 +415,17 @@ body {
     margin-left: 112px;
 
     & label {
-        font-family: "arupala_ultra";
+        font-family: var(--gp-font-heading);
+        font-weight: 900;
+        font-style: normal;
         font-size: clamp(40px, 2.8vw, 100px);
         color: #262626;
     }
 
     & span {
-        font-family: "arupala_bold_ita";
+        font-family: var(--gp-font-heading);
+        font-weight: 700;
+        font-style: italic;
         font-size: clamp(36px, 2.6vw, 96px);
         color: #E4F23C;
         margin-top: 70px;
@@ -442,7 +433,9 @@ body {
 
     & p {
         margin-top: 48px;
-        font-family: "arupala_medium_ita";
+        font-family: var(--gp-font-heading);
+        font-weight: 500;
+        font-style: italic;
         font-size: clamp(20px, 1.4vw, 50px);
         color: #E7E8E1
     }
@@ -472,7 +465,9 @@ body {
 
             &>label {
                 display: block;
-                font-family: "arupala_bold_ita";
+                font-family: var(--gp-font-heading);
+                font-weight: 700;
+                font-style: italic;
                 font-size: clamp(14px, 2dvw, 20px);
                 /* font-size: 14px; */
                 color: #E5E5E5;
@@ -529,13 +524,15 @@ body {
 
             & label {
                 display: block;
-                font-family: "arupala_bold_ita";
+                font-family: var(--gp-font-heading);
+                font-weight: 700;
+                font-style: italic;
                 font-size: 16px;
                 margin-top: 16px;
             }
 
             & span {
-                font-family: "tthoves_reg";
+                font-family: "Inter", sans-serif;
                 font-size: 12px;
                 margin-top: 8px;
             }
@@ -551,7 +548,9 @@ body {
     justify-content: center;
 
     & label {
-        font-family: "arupala_bold";
+        font-family: var(--gp-font-heading);
+        font-weight: 700;
+        font-style: normal;
         font-size: clamp(32px, 7dvw, 95px);
         color: #E4F23C;
     }
@@ -581,7 +580,9 @@ body {
     flex-direction: column;
     align-items: center;
     justify-content: flex-start;
-    font-family: "arupala_super_bold_ita";
+    font-family: var(--gp-font-heading);
+    font-weight: 800;
+    font-style: italic;
     font-size: min(5.3dvw,75px);
     height: clamp(80px,20dvw,240px);
     overflow: hidden;
@@ -670,7 +671,9 @@ body {
         flex-direction: column;
         align-items: center;
         justify-content: flex-start;
-        font-family: "arupala_bold_ita";
+        font-family: var(--gp-font-heading);
+        font-weight: 700;
+        font-style: italic;
 
         & label {
             font-size: 40px;
@@ -709,7 +712,9 @@ body {
 
             & label{
                 display: block;
-                font-family: "arupala_bold_ita";
+                font-family: var(--gp-font-heading);
+                font-weight: 700;
+                font-style: italic;
                 font-size: 24px;
                 margin-top: 24px;
                 margin-left: 16px;
@@ -1078,7 +1083,9 @@ body {
         }
         & span{
             font-size: 14px !important;
-            font-family: "arupala_medium_ita" !important;
+            font-family: var(--gp-font-heading) !important;
+            font-weight: 500 !important;
+            font-style: italic !important;
         }
     }
 

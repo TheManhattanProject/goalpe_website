@@ -1,64 +1,4 @@
 @font-face {
-    font-family: "arupala_bold_ita";
-    src: url("/assets/fonts/arupala_grotesk_trail/arupala_grotesk_trial_bold_italic.ttf");
-}
-
-@font-face {
-    font-family: "arupala_bold";
-    src: url("/assets/fonts/arupala_grotesk_trail/ArupalaGroteskTrial-Bold.ttf");
-}
-
-@font-face {
-    font-family: "arupala_semi_bold";
-    src: url("/assets/fonts/arupala_grotesk_trail/arupala_grotesk_trial-semibold.ttf");
-}
-
-@font-face {
-    font-family: "arupala_semi_bold_ita";
-    src: url("/assets/fonts/arupala_grotesk_trail/arupala_grotesk_trial_semibold_italic.ttf");
-}
-
-@font-face {
-    font-family: "arupala_medium_ita";
-    src: url("/assets/fonts/arupala_grotesk_trail/ArupalaGroteskTrial-MedIta.ttf");
-}
-@font-face {
-    font-family: "arupala_medium";
-    src: url("/assets/fonts/arupala_grotesk_trail/ArupalaGroteskTrial-Medium.ttf");
-}
-
-@font-face {
-    font-family: "arupala_light";
-    src: url("/assets/fonts/arupala_grotesk_trail/ArupalaGroteskTrial-Light.ttf");
-}
-
-@font-face {
-    font-family: "arupala_super_bold_ita";
-    src: url("/assets/fonts/arupala_grotesk_trail/ArupalaGroteskTrial-SuperBdIt.ttf");
-}
-
-@font-face {
-    font-family: "arupala_ultra";
-    src: url("/assets/fonts/arupala_grotesk_trail/ArupalaGroteskTrial-Ultra.ttf");
-}
-
-@font-face {
-    font-family: "tthoves_semi_bold";
-    src: url("/assets/fonts/tt_hoves/tt_hoves_pro_trial_semibold.ttf");
-}
-
-
-@font-face {
-    font-family: "tthoves_reg";
-    src: url("/assets/fonts/tt_hoves/tt_hoves_pro_trial_regular.ttf");
-}
-
-@font-face {
-    font-family: "tthoves_light";
-    src: url("/assets/fonts/tt_hoves//tt_hoves_pro_trial_light.ttf");
-}
-
-@font-face {
     font-family: "roboto_reg";
     src: url("/assets/fonts/roboto/Roboto_Regular.ttf");
 }
@@ -85,7 +25,9 @@ body {
 }
 
 .bodyMain > label{
-    font-family: "arupala_bold_ita";
+    font-family: var(--gp-font-heading);
+    font-weight: 700;
+    font-style: italic;
     color: #E4F23C;
     font-size: 32px;
 }
@@ -117,7 +59,9 @@ body {
     height: 100%;
     background-color: transparent;
     border-radius: 1000px;
-    font-family: "arupala_semi_bold";
+    font-family: var(--gp-font-heading);
+    font-weight: 600;
+    font-style: normal;
     font-size: 16px;
     color: #797979;
     text-align: center;
@@ -142,7 +86,8 @@ body {
 }
 
 .mainBody >  p{
-    font-family: "tthoves_light" !important;
+    font-family: "Inter", sans-serif !important;
+    font-weight: 300;
     font-size: 16px;
     color: #BABABA;
     margin: 0;
@@ -151,7 +96,7 @@ body {
 }
 
 .mainBody > label{
-    font-family: "tthoves_reg";
+    font-family: "Inter", sans-serif;
     font-size: 24px;
     color: #FFFFFF;
     margin-top: 20px;
@@ -159,12 +104,14 @@ body {
 }
 
 .mainBody span{
-    font-family: "tthoves_semi_bold";
+    font-family: "Inter", sans-serif;
+    font-weight: 600;
 }
 
 .mainBody ul{
     list-style-type: disc;
-    font-family: "tthoves_light";
+    font-family: "Inter", sans-serif;
+    font-weight: 300;
     font-size: 16px;
     color: #BABABA;
     margin-top: 0;
@@ -181,7 +128,9 @@ body {
     border-bottom: 2px solid #2D2D2D;
 
     & > label{
-        font-family: "arupala_semi_bold_ita";
+        font-family: var(--gp-font-heading);
+        font-weight: 600;
+        font-style: italic;
         font-size: 24px;
         color: #E7E8E1;
     }
@@ -194,7 +143,9 @@ body {
     }
 
     .tabsBar > div{
-        font-family: "arupala_medium";
+        font-family: var(--gp-font-heading);
+        font-weight: 500;
+        font-style: normal;
         font-size: 12px;
         padding: 0 4px;
     }

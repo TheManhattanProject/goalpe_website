@@ -1,0 +1,27 @@
+@font-face {
+    font-family: "Inter";
+    src: url("../assets/fonts/inter/InterVariable.woff2") format("woff2");
+    font-style: normal;
+    font-weight: 100 900;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: "Zalando Sans Expanded";
+    src: url("../assets/fonts/zalando_sans_expanded/ZalandoSansExpanded.woff2") format("woff2");
+    font-style: normal;
+    font-weight: 200 900;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: "Zalando Sans Expanded";
+    src: url("../assets/fonts/zalando_sans_expanded/ZalandoSansExpandedItalic.woff2") format("woff2");
+    font-style: italic;
+    font-weight: 200 900;
+    font-display: swap;
+}
+
+:root {
+    --gp-font-heading: "Zalando Sans Expanded", "Segoe UI", system-ui, sans-serif;
+}
