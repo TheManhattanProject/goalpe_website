@@ -19,6 +19,14 @@
           {
             "/": "/fantasy/*",
             "comment": "Fantasy game review"
+          },
+          {
+            "/": "/match/*",
+            "comment": "Match detail (match pushes, Live Activities, shared matches)"
+          },
+          {
+            "/": "/leagues/*",
+            "comment": "Football league detail (shared leagues)"
           }
         ]
       }
